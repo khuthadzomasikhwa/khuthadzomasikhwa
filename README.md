@@ -3,14 +3,16 @@
 
 Final-year BSc Mathematical Sciences student at the University of Limpopo, majoring in Computer Science and Statistics.
 
-I am interested in software development, data science, machine learning and artificial intelligence. I enjoy applying programming, mathematics and statistical techniques to solve practical problems.
+Two-time Overall Best Student in BSc Mathematical Sciences, with interests in software development, data science, machine learning and artificial intelligence.
+
+I enjoy applying programming, mathematics and statistical techniques to solve practical problems and develop technology-driven solutions.
 
 ## Technical Skills
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, Java, C++ |
-| Web Development | HTML, CSS, JavaScript, PHP, React |
+| Programming | Python, Java, C++, JavaScript |
+| Web Development | HTML, CSS, PHP, React, FastAPI |
 | Machine Learning | TensorFlow, Keras, Scikit-learn, CNNs, Transfer Learning |
 | Data Analysis | Pandas, NumPy, Statistical Analysis |
 | Databases | MySQL, PostgreSQL, Supabase |
@@ -18,23 +20,32 @@ I am interested in software development, data science, machine learning and arti
 
 ## Featured Projects
 
-### DeepSight — AI-Assisted Eye Disease Screening
+### [DeepSight — AI-Assisted Eye Disease Screening](https://github.com/khuthadzomasikhwa/DEEPSIGHT)
 
-A full-stack medical imaging platform designed to assist healthcare professionals with eye disease screening using deep learning.
+A full-stack AI-assisted eye disease screening and eye care management platform developed as a final-year academic project.
 
-- Developed a CNN-based image classification system using transfer learning.
-- Integrated appointment management, authentication and medical reporting.
-- Built using React, FastAPI, TensorFlow and Supabase.
+- Developed a CNN-based image classification system using MobileNetV2 and transfer learning.
+- Implemented classification of retinal images across five categories.
+- Developed dedicated patient, ophthalmologist and administrator dashboards.
+- Integrated appointment management, secure authentication, medical reporting and real-time messaging.
+- Implemented role-based access control and database security using Row-Level Security (RLS).
+- Conducted model evaluation using cross-validation and classification performance metrics.
+
+**Technologies:** React, JavaScript, Python, FastAPI, TensorFlow, Keras, PostgreSQL and Supabase.
+
+**Note:** DeepSight is an academic prototype and is not a clinically validated medical system.
 
 ### [Thyroid Classification](https://github.com/khuthadzomasikhwa/thyroid-classification)
 
-A machine learning project focused on classifying thyroid conditions using historical clinical data.
+An end-to-end machine learning project focused on classifying thyroid conditions using historical clinical data.
 
-- Data cleaning, preprocessing and exploratory data analysis.
-- Classification using Logistic Regression and Random Forest.
-- Class imbalance handling using SMOTE and class weighting.
-- Model evaluation using stratified cross-validation.
-- Interactive prediction interface.
+- Performed data cleaning, preprocessing and exploratory data analysis.
+- Developed classification models using Logistic Regression and Random Forest.
+- Addressed class imbalance using SMOTE and class weighting.
+- Evaluated model performance using stratified cross-validation.
+- Developed an interactive prediction interface.
+
+**Technologies:** Python, Scikit-learn, Pandas, NumPy, React and JavaScript.
 
 ## Education
 
@@ -63,9 +74,8 @@ Majors: Computer Science and Statistics
 - Data Science and Analytics
 - Artificial Intelligence and Machine Learning
 
-Open to graduate programmes and opportunities to develop my technical and professional skills.
+Open to 2027 graduate programmes and opportunities to apply my technical, analytical and problem-solving skills to real-world projects.
 
 ## Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/khuthadzo-masikhwa-2489b8241)
-
